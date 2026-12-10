@@ -57,13 +57,15 @@
 #' @family Wald Confidence Intervals Functions
 #' @keywords wald ci
 #' @export
-CIWald <- function(est,
-                   se,
-                   theta = 0,
-                   alpha = c(0.05, 0.01, 0.001),
-                   z = FALSE,
-                   df,
-                   test = FALSE) {
+CIWald <- function(
+  est,
+  se,
+  theta = 0,
+  alpha = c(0.05, 0.01, 0.001),
+  z = FALSE,
+  df,
+  test = FALSE
+) {
   .CheckCIWald(
     est = est,
     se = se,

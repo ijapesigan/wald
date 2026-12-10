@@ -1,9 +1,7 @@
 ## ---- test-wald-probsof-alpha
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 tol) {
+  FUN = function(i, text, tol) {
     testthat::skip_on_cran()
     message(text)
     testthat::test_that(

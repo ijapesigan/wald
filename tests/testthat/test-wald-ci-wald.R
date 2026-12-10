@@ -1,10 +1,7 @@
 ## ---- test-wald-ci-wald
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 n,
-                 tol) {
+  FUN = function(i, text, n, tol) {
     testthat::skip_on_cran()
     message(text)
     x <- data.frame(
@@ -64,10 +61,7 @@ lapply(
 
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 n,
-                 tol) {
+  FUN = function(i, text, n, tol) {
     testthat::skip_on_cran()
     message(text)
     x <- data.frame(
@@ -127,9 +121,7 @@ lapply(
 
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 n) {
+  FUN = function(i, text, n) {
     testthat::skip_on_cran()
     message(text)
     x <- data.frame(

@@ -43,9 +43,11 @@
 #' @family Wald Confidence Intervals Functions
 #' @keywords wald multivariate
 #' @export
-Wald <- function(est,
-                 var_est,
-                 theta = NULL) {
+Wald <- function(
+  est,
+  var_est,
+  theta = NULL
+) {
   .CheckWald(
     est = est,
     var_est = var_est,

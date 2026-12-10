@@ -21,9 +21,11 @@
 #' @family Wald Confidence Intervals Functions
 #' @keywords wald multivariate internal
 #' @noRd
-.CheckWald <- function(est,
-                       var_est,
-                       theta) {
+.CheckWald <- function(
+  est,
+  var_est,
+  theta
+) {
   stopifnot(
     is.vector(x = est),
     is.matrix(x = var_est)
