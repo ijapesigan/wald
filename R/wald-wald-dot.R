@@ -41,9 +41,11 @@
 #' @family Wald Confidence Intervals Functions
 #' @keywords wald multivariate internal
 #' @noRd
-.Wald <- function(est,
-                  var_inv,
-                  theta = NULL) {
+.Wald <- function(
+  est,
+  var_inv,
+  theta = NULL
+) {
   if (is.null(x = theta)) {
     dif <- est
   } else {

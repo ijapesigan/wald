@@ -27,13 +27,15 @@
 #' @family Wald Confidence Intervals Functions
 #' @keywords wald ci internal
 #' @noRd
-.CheckCIWald <- function(est,
-                         se,
-                         theta,
-                         alpha,
-                         z,
-                         df,
-                         test) {
+.CheckCIWald <- function(
+  est,
+  se,
+  theta,
+  alpha,
+  z,
+  df,
+  test
+) {
   stopifnot(
     is.numeric(x = est),
     is.numeric(x = se),
